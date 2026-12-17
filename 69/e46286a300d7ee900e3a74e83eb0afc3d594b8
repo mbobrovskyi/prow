@@ -1,0 +1,25 @@
+pkg/plugins/approve/approvers/owners.go
+  s_543b1299dfd407::t_d2e3f05b42b61a 213,223-224,229
+  s_543b1299dfd407::t_fb821a870b539e 245-248,252-258,266-271,273-285,287-289,291-293,295-296
+  s_543b1299dfd407::t_69114e2bf2d111 26
+pkg/plugins/approve/approvers/approvers_test.go
+  s_543b1299dfd407::t_db0f66fe518bf6 441,575-576
+pkg/plugins/approve/approvers/owners_test.go
+  s_543b1299dfd407::t_cdd252e2814a0e 286,327-333,747-750,792-835,842-847
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "69e46286a300d7ee900e3a74e83eb0afc3d594b8",
+  "prompts": {},
+  "sessions": {
+    "s_543b1299dfd407": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "20621ea8-173c-46c9-818d-deca76fa0dfb",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Mykhailo Bobrovskyi <mikhail.bobrovsky@gmail.com>"
+    }
+  }
+}
